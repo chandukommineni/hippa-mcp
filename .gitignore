@@ -1,0 +1,69 @@
+# Dependency directories
+node_modules/
+
+# Package managers
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+out/
+coverage/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# TypeScript
+*.tsbuildinfo
+
+# Next.js
+.next/
+.next/cache/
+
+# Nuxt.js
+.nuxt/
+
+# Vite
+vite.svg
+
+# Parcel
+.cache/
+.parcel-cache/
+
+# Temporary files
+tmp/
+temp/
+
+# Test output
+coverage/
+.nyc_output/
+
+# Lock files (optional – usually keep them)
+# package-lock.json
+# pnpm-lock.yaml
+# yarn.lock
+
+# Docker
+docker-compose.override.yml
+
+# Misc
+*.local
